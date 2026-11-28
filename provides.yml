@@ -1,4 +1,3 @@
-icon: fa-plug
 client_tabs:
     pci-tab:
         view: pci_tab
