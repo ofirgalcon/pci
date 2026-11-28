@@ -15,6 +15,7 @@ Table Schema
 * driver_installed - boolean - Is driver installed
 * link_speed - varchar(255) - Link speed
 * link_width - varchar(255) - Link width
+* msi - boolean - Message Signaled Interrupts supported
 * device_name - varchar(255) - Device name
 * revision_id - varchar(255) - Revision ID
 * slot_name - varchar(255) - Slot name
