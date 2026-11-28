@@ -1,5 +1,11 @@
 <div id="pci-tab"></div>
-<h2 data-i18n="pci.clienttab"></h2>
+
+<div id="lister" style="font-size: large; float: right;">
+    <a href="/show/listing/pci/pci" title="List">
+        <i class="btn btn-default tab-btn fa fa-list-alt"></i>
+    </a>
+</div>
+<h2><i class="fa fa-plug"></i> <span data-i18n="pci.pci"></span></h2>
 
 <div id="pci-msg" data-i18n="listing.loading" class="col-lg-12 text-center"></div>
 
