@@ -1,6 +1,6 @@
 {
-    "name": "ofirgalcon/pci",
+    "name": "tuxudo/pci",
     "license": "MIT",
     "description": "PCI module for munkireport.",
-    "homepage": "https://github.com/ofirgalcon/pci"
+    "homepage": "https://github.com/tuxudo/pci"
 }

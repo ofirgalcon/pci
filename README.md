@@ -1,6 +1,10 @@
 PCI module
 ==============
 
+## Upstream
+
+The canonical Composer package is **tuxudo/pci**. This GitHub repository may hold a working tree or PR branch against [tuxudo/pci](https://github.com/tuxudo/pci).
+
 Provides the status of PCI devices.
 
 Data can be viewed under the PCI Devices tab on the client details page or using the PCI list view.
