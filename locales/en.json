@@ -15,5 +15,8 @@
     "subsystem_id": "Subsystem ID",
     "subsystem_vendor_id": "Subsystem Vendor ID",
     "vendor_id": "Vendor ID",
-    "report": "PCI Report"
+    "report": "PCI Report",
+    "tooltips": {
+        "devices": "PCI device distribution. device name and count."
+    }
 }
